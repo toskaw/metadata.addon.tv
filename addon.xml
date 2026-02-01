@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<addon id="metadata.addon.tv" name="TV scraper from Video Addon" version="1.0.0" provider-name="toskawa">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+    <import addon="xbmc.metadata" version="2.1.0"/>
+    <import addon="script.module.simplejson" version="2.0.10" />
+  </requires>
+
+  <extension point="xbmc.metadata.scraper.tvshows"
+             library="scraper.py"/>
+  <extension point="xbmc.service" library="service.py" />
+
+  <extension point="xbmc.addon.metadata">
+        <license>Unlicense</license>
+        <platform>all</platform>
+        <source>https://github.com/toskaw/</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+        <summary lang="en">TV Scraper from Video Addons</summary>
+        <description lang="en"></description>
+    </extension>
+</addon>
