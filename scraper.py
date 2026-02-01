@@ -124,14 +124,15 @@ elif action == 'getdetails':
     tags.setShowLinks(info['showlink'])
     tags.setWriters(info['writer'])
     tags.setDirectors(info['director'])
-    tags.setStudios(info['studio'])
+    #tags.setStudios(info['studio'])
     tags.setPremiered(info['premiered'])
     tags.setFirstAired(info['firstaired'])
     tags.setCast(info['cast'])
     tags.setTags(info['tag'])
     for key, val in info['art'].items():
         tags.addAvailableArtwork(val, key)
-
+        
+    liz.setAvailableFanart([{'image': info['art']['thumb']}])
     xbmcplugin.setResolvedUrl(handle=plugin_handle, succeeded=True, listitem=liz)
 
 elif action == 'getepisodelist':
