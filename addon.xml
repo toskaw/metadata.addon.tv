@@ -8,7 +8,6 @@
 
   <extension point="xbmc.metadata.scraper.tvshows"
              library="scraper.py"/>
-  <extension point="xbmc.service" library="service.py" />
 
   <extension point="xbmc.addon.metadata">
         <license>Unlicense</license>

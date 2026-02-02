@@ -9,7 +9,8 @@ import xbmcgui
 import xbmcplugin
 import xbmc
 
-from lib import Cache
+from lib import Cache, create_tables
+
 
 def get_params():
     param_string = sys.argv[2][1:]
@@ -80,6 +81,12 @@ def get_episode_details(path, filepath):
 params = get_params()
 plugin_handle = int(sys.argv[1])
 action = params.get('action')
+#initialize DB
+create_tables()
+    
+# cache warming
+cache = Cache()
+cache.delete_expired()
 
 if action == 'find':
     title = params['title']
